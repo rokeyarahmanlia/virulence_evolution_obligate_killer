@@ -44,7 +44,7 @@ Operating system windows 11
 |SciMLSensitivity           |v7.119.12|
 
 **How to run the code**
-Install Julia 1.11.9 from https://julialang.org/downloads/.
+Install Julia from https://julialang.org/downloads/.
 Download this repository and open Julia in its folder.
 Install the packages.
 Open Time_dynamics_Fig1-4.ipynb and --> Run All. Do the same for Contour_fitness_Fig5-7.ipynb.
